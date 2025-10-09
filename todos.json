@@ -1,0 +1,32 @@
+[
+  {
+    "ID": 1,
+    "Task": "Learn Go basics",
+    "Completed": false
+  },
+  {
+    "ID": 3,
+    "Task": "Add JSON read/write support",
+    "Completed": true
+  },
+  {
+    "ID": 4,
+    "Task": "Refactor code with better structure",
+    "Completed": true
+  },
+  {
+    "ID": 5,
+    "Task": "Write project documentation",
+    "Completed": false
+  },
+  {
+    "ID": 6,
+    "Task": "Write project",
+    "Completed": false
+  },
+  {
+    "ID": 7,
+    "Task": "chill",
+    "Completed": false
+  }
+]
