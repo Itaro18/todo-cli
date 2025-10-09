@@ -1,0 +1,11 @@
+# Ignore compiled binaries
+*.exe
+*.out
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+
+# Ignore environment variables
+.env
